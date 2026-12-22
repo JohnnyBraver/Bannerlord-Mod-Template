@@ -17,3 +17,8 @@ The example assumes the CaravanTools checkout created above. Qualify a
 duplicate ID as `Repository/ModuleId`. External aliases include Harmony,
 ButterLib, MCM and UIExtenderEx. Other installed modules with one distinct
 DLL can be selected by folder name or module ID.
+
+Review the generated files and commit from the new module directory.
+Keep personal workflow preferences in your own workspace. For a public
+module, confirm a fresh checkout can build using only the documented
+dependencies. Check the reusable workflow reference before enabling CI.

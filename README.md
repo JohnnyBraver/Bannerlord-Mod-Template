@@ -3,6 +3,10 @@
 A Bannerlord single-player module. See [verification](docs/testing.md) and
 [release notes](CHANGELOG.md).
 
+Keep the module ID, assembly name, namespace and manifest in sync. Test
+changes to save data and dependencies against an existing campaign. Leave
+game assemblies, local paths, build output and player data out of Git.
+
 Clone this repository directly inside your
 [Bannerlord-Dev-Environment](https://github.com/JohnnyBraver/Bannerlord-Dev-Environment)
 checkout. Run these PowerShell commands from the mod repository root.
