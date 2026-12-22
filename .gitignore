@@ -1,0 +1,9 @@
+# Build folders
+**/bin/
+**/obj/
+.vs/
+*.user
+.tmp/
+publish/*.zip
+*.user
+TestResults/

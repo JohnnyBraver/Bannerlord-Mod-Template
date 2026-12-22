@@ -1,0 +1,11 @@
+<Project Sdk="Microsoft.NET.Sdk">
+  <PropertyGroup>
+    <IsTestProject>true</IsTestProject>
+    <IsPackable>false</IsPackable>
+  </PropertyGroup>
+  <Import Project="$(BannerlordBuildProps)" />
+  <ItemGroup>
+    <ProjectReference Include="../../ExampleMod/ExampleMod.csproj" />
+    <None Include="../../ExampleMod/SubModule.xml" Link="SubModule.xml" CopyToOutputDirectory="PreserveNewest" />
+  </ItemGroup>
+</Project>
